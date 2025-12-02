@@ -1,0 +1,40 @@
+body {
+    background-color: brown;
+}
+h1 {
+    text-align: center;
+    font-weight: bolder;
+    color: red;
+    text-decoration: underline;
+}
+.minta {
+    margin: 10px;
+    border-left: 7px solid red;
+}
+p {
+    margin: 10px;
+    text-align: justify;
+}
+img {
+    margin: 15px;
+    padding: 3px;
+    border: 2px solid black;
+    border-radius: 999px;
+    
+}
+.láthatatlan {
+    list-style: none;
+}
+.linkek {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 15pt;
+    font-weight: bolder;
+    text-decoration: underline;
+}
+a {
+    text-decoration: none;
+    color: blue;
+}
+a:hover {
+    color: tomato;
+}
